@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Account — TRIYATRI-TRADERS</title>
+  <meta name="description" content="Manage your TRIYATRI-TRADERS profile, orders, saved delivery addresses, wishlist, and account security settings.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <link rel="stylesheet" href="assets/css/customer.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="index.html" class="brand-logo">
+          <span class="brand-logo-icon"><img src="TRIYATRI-TRADERS-LOGO_.jpeg" alt=""></span>
+          <span>TRIYATRI-TRADERS</span>
+        </a>
+
+        <div class="header-search">
+          <form id="globalSearchForm">
+            <input type="text" id="globalSearchInput" placeholder="Search for headphones, watches, sneakers..." autocomplete="off">
+            <button type="submit" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+          </form>
+          <div id="searchSuggestions" class="search-suggestions"></div>
+        </div>
+
+        <div class="header-actions">
+          <a href="account.html" class="action-link" style="color: var(--color-accent);">
+            <i class="fa-solid fa-user"></i>
+            <span class="action-text">Account</span>
+          </a>
+          <a href="wishlist.html" class="action-link">
+            <i class="fa-regular fa-heart"></i>
+            <span class="badge-count js-wishlist-count">0</span>
+            <span class="action-text">Wishlist</span>
+          </a>
+          <a href="cart.html" class="action-link">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span class="badge-count js-cart-count">0</span>
+            <span class="action-text">Cart</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <nav class="main-nav">
+      <div class="container">
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="shop.html">All Products</a>
+          <a href="shop.html?category=Electronics">Electronics</a>
+          <a href="shop.html?category=Fashion">Fashion</a>
+          <a href="shop.html?category=Footwear">Footwear</a>
+          <a href="shop.html?category=Accessories">Accessories</a>
+          <a href="shop.html?category=Home+Decor">Home Decor</a>
+          <a href="shop.html?category=Beauty">Beauty</a>
+          <a href="account.html" class="active">My Account</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Account Dashboard -->
+  <main class="account-page">
+    <div class="container">
+      <div class="account-breadcrumb">
+        <a href="index.html">Home</a> <i class="fa-solid fa-chevron-right"></i> <span>My Account</span>
+      </div>
+
+      <div class="account-layout">
+        <!-- Sidebar Navigation -->
+        <aside class="account-sidebar">
+          <div class="account-user-card">
+            <div class="user-avatar" id="userAvatarInitials">VS</div>
+            <div class="user-meta">
+              <h3 id="sidebarUserName">Welcome Back</h3>
+              <p id="sidebarUserEmail">customer@example.com</p>
+            </div>
+          </div>
+
+          <nav class="account-nav" aria-label="Account sections">
+            <button class="account-nav-btn active" data-tab="overview">
+              <i class="fa-solid fa-gauge-high"></i> Dashboard Overview
+            </button>
+            <button class="account-nav-btn" data-tab="orders">
+              <i class="fa-solid fa-box-open"></i> My Orders
+            </button>
+            <button class="account-nav-btn" data-tab="profile">
+              <i class="fa-regular fa-id-card"></i> Profile Details
+            </button>
+            <button class="account-nav-btn" data-tab="addresses">
+              <i class="fa-solid fa-location-dot"></i> Saved Addresses
+            </button>
+            <button class="account-nav-btn" data-tab="wishlist">
+              <i class="fa-regular fa-heart"></i> My Wishlist
+            </button>
+            <button class="account-nav-btn" data-tab="security">
+              <i class="fa-solid fa-shield-halved"></i> Password & Security
+            </button>
+            <button class="account-nav-btn logout-btn" id="logoutBtn">
+              <i class="fa-solid fa-right-from-bracket"></i> Logout
+            </button>
+          </nav>
+        </aside>
+
+        <!-- Content Panels -->
+        <section class="account-content">
+
+          <!-- 1. Overview Tab -->
+          <div class="account-panel active" id="tab-overview">
+            <div class="panel-header">
+              <h2>Account Overview</h2>
+              <p>Quick snapshot of your recent orders, saved items, and delivery details.</p>
+            </div>
+
+            <div class="stats-grid">
+              <div class="stat-card">
+                <div class="stat-icon blue"><i class="fa-solid fa-bag-shopping"></i></div>
+                <div>
+                  <div class="stat-value" id="statTotalOrders">0</div>
+                  <div class="stat-label">Total Orders</div>
+                </div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-icon green"><i class="fa-solid fa-truck-fast"></i></div>
+                <div>
+                  <div class="stat-value" id="statDeliveredOrders">0</div>
+                  <div class="stat-label">Delivered</div>
+                </div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-icon amber"><i class="fa-solid fa-heart"></i></div>
+                <div>
+                  <div class="stat-value" id="statWishlistCount">0</div>
+                  <div class="stat-label">Wishlist Items</div>
+                </div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-icon slate"><i class="fa-solid fa-location-dot"></i></div>
+                <div>
+                  <div class="stat-value" id="statAddressCount">0</div>
+                  <div class="stat-label">Saved Addresses</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="card-block">
+              <div class="card-block-header">
+                <h3>Recent Orders</h3>
+                <button class="section-link" data-switch-tab="orders">View All Orders <i class="fa-solid fa-arrow-right"></i></button>
+              </div>
+              <div id="recentOrdersPreview"></div>
+            </div>
+          </div>
+
+          <!-- 2. Orders Tab -->
+          <div class="account-panel" id="tab-orders">
+            <div class="panel-header">
+              <h2>My Orders</h2>
+              <p>Track active deliveries and view your past order history.</p>
+            </div>
+            <div class="card-block">
+              <div class="table-responsive">
+                <table class="orders-table">
+                  <thead>
+                    <tr>
+                      <th>Order ID</th>
+                      <th>Date</th>
+                      <th>Items</th>
+                      <th>Total</th>
+                      <th>Payment</th>
+                      <th>Status</th>
+                      <th>Action</th>
+                    </tr>
+                  </thead>
+                  <tbody id="ordersTableBody"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. Profile Tab -->
+          <div class="account-panel" id="tab-profile">
+            <div class="panel-header">
+              <h2>Profile Details</h2>
+              <p>Update your personal contact information for faster checkout and order alerts.</p>
+            </div>
+            <div class="card-block">
+              <form id="profileForm" class="account-form">
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="profileFirstName">First Name</label>
+                    <input type="text" id="profileFirstName" required placeholder="Enter first name">
+                  </div>
+                  <div class="form-group">
+                    <label for="profileLastName">Last Name</label>
+                    <input type="text" id="profileLastName" required placeholder="Enter last name">
+                  </div>
+                </div>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="profileEmail">Email Address</label>
+                    <input type="email" id="profileEmail" required placeholder="you@example.com">
+                  </div>
+                  <div class="form-group">
+                    <label for="profilePhone">Mobile Number</label>
+                    <input type="tel" id="profilePhone" required placeholder="+91 9876543210">
+                  </div>
+                </div>
+                <button type="submit" class="btn btn-primary">
+                  <i class="fa-solid fa-floppy-disk"></i> Save Changes
+                </button>
+              </form>
+            </div>
+          </div>
+
+          <!-- 4. Addresses Tab -->
+          <div class="account-panel" id="tab-addresses">
+            <div class="panel-header panel-header-flex">
+              <div>
+                <h2>Saved Delivery Addresses</h2>
+                <p>Manage where your orders are delivered.</p>
+              </div>
+              <button class="btn btn-accent btn-sm" id="toggleAddressFormBtn">
+                <i class="fa-solid fa-plus"></i> Add New Address
+              </button>
+            </div>
+
+            <div class="card-block hidden" id="addAddressCard" style="margin-bottom: 20px;">
+              <h3 style="margin-bottom: 16px;">New Delivery Address</h3>
+              <form id="addressForm" class="account-form">
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="addrLabel">Label (Home / Office)</label>
+                    <input type="text" id="addrLabel" required placeholder="Home">
+                  </div>
+                  <div class="form-group">
+                    <label for="addrName">Recipient Name</label>
+                    <input type="text" id="addrName" required placeholder="Full Name">
+                  </div>
+                </div>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="addrPhone">Mobile Number</label>
+                    <input type="tel" id="addrPhone" required placeholder="10-digit mobile number">
+                  </div>
+                  <div class="form-group">
+                    <label for="addrPincode">Pincode</label>
+                    <input type="text" id="addrPincode" required maxlength="6" placeholder="110001">
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="addrLine">Full Street Address / House No. / Landmark</label>
+                  <textarea id="addrLine" rows="2" required placeholder="House/Flat No., Street, Area, Landmark"></textarea>
+                </div>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="addrCity">City</label>
+                    <input type="text" id="addrCity" required placeholder="City">
+                  </div>
+                  <div class="form-group">
+                    <label for="addrState">State</label>
+                    <input type="text" id="addrState" required placeholder="State">
+                  </div>
+                </div>
+                <div style="display:flex;gap:10px;">
+                  <button type="submit" class="btn btn-primary btn-sm">Save Address</button>
+                  <button type="button" class="btn btn-outline btn-sm" id="cancelAddressBtn">Cancel</button>
+                </div>
+              </form>
+            </div>
+
+            <div class="addresses-grid" id="addressesList"></div>
+          </div>
+
+          <!-- 5. Wishlist Tab -->
+          <div class="account-panel" id="tab-wishlist">
+            <div class="panel-header">
+              <h2>My Wishlist</h2>
+              <p>Products you saved for later shopping.</p>
+            </div>
+            <div id="accountWishlistGrid" class="product-grid" style="grid-template-columns: repeat(3, 1fr);"></div>
+          </div>
+
+          <!-- 6. Security Tab -->
+          <div class="account-panel" id="tab-security">
+            <div class="panel-header">
+              <h2>Password & Security</h2>
+              <p>Keep your account secure with a strong password.</p>
+            </div>
+            <div class="card-block">
+              <form id="passwordForm" class="account-form" style="max-width: 480px;">
+                <div class="form-group">
+                  <label for="currentPassword">Current Password</label>
+                  <input type="password" id="currentPassword" required placeholder="Enter current password">
+                </div>
+                <div class="form-group">
+                  <label for="newPassword">New Password</label>
+                  <input type="password" id="newPassword" required minlength="6" placeholder="Minimum 6 characters">
+                </div>
+                <div class="form-group">
+                  <label for="confirmPassword">Confirm New Password</label>
+                  <input type="password" id="confirmPassword" required minlength="6" placeholder="Re-enter new password">
+                </div>
+                <button type="submit" class="btn btn-primary">
+                  <i class="fa-solid fa-lock"></i> Update Password
+                </button>
+              </form>
+            </div>
+          </div>
+
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <!-- Order Details Modal -->
+  <div class="modal-backdrop hidden" id="orderModal">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 id="modalOrderTitle">Order Details</h3>
+        <button class="modal-close" id="closeOrderModal" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="modal-body" id="modalOrderBody"></div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none;padding-top:0;">
+        <span>© 2026 TRIYATRI-TRADERS. All rights reserved.</span>
+        <a href="shop.html" style="color:#93c5fd;">Continue Shopping</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/customer.js"></script>
+</body>
+</html>

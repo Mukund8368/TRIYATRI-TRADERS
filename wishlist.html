@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Wishlist — TRIYATRI-TRADERS</title>
+  <meta name="description" content="View and manage your saved favorite products on TRIYATRI-TRADERS. Move items to your cart anytime for fast checkout.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <link rel="stylesheet" href="assets/css/wishlist.css">
+</head>
+<body>
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    Free doorstep delivery on orders above ₹999 • Use code <strong>WELCOME10</strong> for 10% off.
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="index.html" class="brand-logo">
+          <span class="brand-logo-icon"><img src="TRIYATRI-TRADERS-LOGO_.jpeg" alt=""></span>
+          <span>TRIYATRI-TRADERS</span>
+        </a>
+
+        <div class="header-search">
+          <form id="globalSearchForm">
+            <input type="text" id="globalSearchInput" placeholder="Search for headphones, watches, sneakers..." autocomplete="off">
+            <button type="submit" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+          </form>
+          <div id="searchSuggestions" class="search-suggestions"></div>
+        </div>
+
+        <div class="header-actions">
+          <a href="account.html" class="action-link">
+            <i class="fa-regular fa-user"></i>
+            <span class="action-text">Account</span>
+          </a>
+          <a href="wishlist.html" class="action-link" style="color: var(--color-accent);">
+            <i class="fa-solid fa-heart"></i>
+            <span class="badge-count js-wishlist-count">0</span>
+            <span class="action-text">Wishlist</span>
+          </a>
+          <a href="cart.html" class="action-link">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span class="badge-count js-cart-count">0</span>
+            <span class="action-text">Cart</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <nav class="main-nav">
+      <div class="container">
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="shop.html">All Products</a>
+          <a href="shop.html?category=Electronics">Electronics</a>
+          <a href="shop.html?category=Fashion">Fashion</a>
+          <a href="shop.html?category=Footwear">Footwear</a>
+          <a href="shop.html?category=Accessories">Accessories</a>
+          <a href="shop.html?category=Home+Decor">Home Decor</a>
+          <a href="shop.html?category=Beauty">Beauty</a>
+          <a href="account.html">My Account</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Wishlist Section -->
+  <main class="wishlist-page">
+    <div class="container">
+      <div class="wishlist-breadcrumb">
+        <a href="index.html">Home</a> <i class="fa-solid fa-chevron-right"></i> <span>Wishlist</span>
+      </div>
+
+      <div class="wishlist-header">
+        <div>
+          <h1 class="section-title">My Wishlist</h1>
+          <p class="section-subtitle" id="wishlistCountText">0 saved items</p>
+        </div>
+
+        <div class="wishlist-header-actions" id="wishlistHeaderActions">
+          <button type="button" class="btn btn-accent btn-sm" id="moveAllToCartBtn">
+            <i class="fa-solid fa-cart-plus"></i> Move All to Cart
+          </button>
+          <button type="button" class="btn btn-outline btn-sm" id="clearWishlistBtn" style="color: var(--color-danger); border-color: #fecaca;">
+            <i class="fa-regular fa-trash-can"></i> Clear Wishlist
+          </button>
+        </div>
+      </div>
+
+      <!-- Empty Wishlist State -->
+      <div class="wishlist-empty hidden" id="wishlistEmptyState">
+        <div class="wishlist-empty-icon"><i class="fa-regular fa-heart"></i></div>
+        <h2>Your wishlist is empty</h2>
+        <p>Tap the heart icon on any product while browsing to save your favorites here for later.</p>
+        <a href="shop.html" class="btn btn-primary">
+          <i class="fa-solid fa-bag-shopping"></i> Explore Products
+        </a>
+      </div>
+
+      <!-- Saved Items Grid -->
+      <div class="wishlist-grid" id="wishlistGrid"></div>
+
+      <!-- Recommended Section when Wishlist has items -->
+      <section class="wishlist-recommend" id="wishlistRecommendSection">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title" style="font-size: 1.5rem;">You Might Also Like</h2>
+            <p class="section-subtitle">Popular picks from our catalog.</p>
+          </div>
+          <a href="shop.html" class="section-link">View All <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div id="recommendedGrid" class="product-grid"></div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none;padding-top:0;">
+        <span>© 2026 TRIYATRI-TRADERS. All rights reserved.</span>
+        <a href="shop.html" style="color:#93c5fd;">Continue Shopping</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/wishlist.js"></script>
+</body>
+</html>

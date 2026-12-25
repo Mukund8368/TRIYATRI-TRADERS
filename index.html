@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TRIYATRI-TRADERS — Premium Online Shopping in India</title>
+  <meta name="description" content="Shop premium electronics, fashion, footwear, accessories, home decor, and beauty essentials with fast doorstep delivery across India.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    Free doorstep delivery on orders above ₹999 • Use code <strong>WELCOME10</strong> for 10% off your first order.
+    <a href="shop.html">Shop Now</a>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="index.html" class="brand-logo">
+          <span class="brand-logo-icon"><img src="TRIYATRI-TRADERS-LOGO_.jpeg" alt=""></span>
+          <span>TRIYATRI.TRADERS</span>
+        </a>
+
+        <div class="header-search">
+          <form id="globalSearchForm">
+            <input type="text" id="globalSearchInput" placeholder="Search for headphones, watches, sneakers..." autocomplete="off">
+            <button type="submit" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+          </form>
+          <div id="searchSuggestions" class="search-suggestions"></div>
+        </div>
+
+        <div class="header-actions">
+          <a href="account.html" class="action-link">
+            <i class="fa-regular fa-user"></i>
+            <span class="action-text">Account</span>
+          </a>
+          <a href="wishlist.html" class="action-link">
+            <i class="fa-regular fa-heart"></i>
+            <span class="badge-count js-wishlist-count">0</span>
+            <span class="action-text">Wishlist</span>
+          </a>
+          <a href="cart.html" class="action-link">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span class="badge-count js-cart-count">0</span>
+            <span class="action-text">Cart</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <nav class="main-nav">
+      <div class="container">
+        <div class="nav-links">
+          <a href="index.html" class="active">Home</a>
+          <a href="shop.html">All Products</a>
+          <a href="shop.html?category=Electronics">Electronics</a>
+          <a href="shop.html?category=Fashion">Fashion</a>
+          <a href="shop.html?category=Footwear">Footwear</a>
+          <a href="shop.html?category=Accessories">Accessories</a>
+          <a href="shop.html?category=Home+Decor">Home Decor</a>
+          <a href="shop.html?category=Beauty">Beauty</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-main">
+          <img src="assets/images/banners/hero-main.jpg" alt="Curated modern lifestyle essentials"
+               onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1400&q=80';">
+          <div class="hero-content">
+            <span class="hero-badge">Season Collection 2026</span>
+            <h1>Curated Essentials for Modern Living</h1>
+            <p>Discover verified quality across electronics, timeless fashion, and everyday homeware—backed by fast shipping and secure checkout.</p>
+            <div style="display:flex;gap:12px;flex-wrap:wrap;">
+              <a href="shop.html" class="btn btn-light">Explore Catalog <i class="fa-solid fa-arrow-right"></i></a>
+              <a href="#special-offers" class="btn btn-outline" style="color:#fff;border-color:rgba(255,255,255,0.4);">View Offers</a>
+            </div>
+          </div>
+        </div>
+        <div class="hero-side">
+          <a href="shop.html?category=Electronics" class="promo-card">
+            <img src="assets/images/banners/promo-tech.jpg" alt="Premium Audio & Tech"
+                 onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=80';">
+            <div class="promo-card-content">
+              <h3>Audio & Wearables</h3>
+              <p>Up to 25% off flagship picks</p>
+              <span class="section-link" style="color:#93c5fd;">Shop Tech <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+          </a>
+          <a href="shop.html?category=Footwear" class="promo-card">
+            <img src="assets/images/banners/promo-shoes.jpg" alt="Sneakers & Footwear"
+                 onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80';">
+            <div class="promo-card-content">
+              <h3>Performance Footwear</h3>
+              <p>Fresh drops ready to ship</p>
+              <span class="section-link" style="color:#93c5fd;">Shop Shoes <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- Trust Bar -->
+      <div class="trust-bar">
+        <div class="trust-item">
+          <div class="trust-icon"><i class="fa-solid fa-truck-fast"></i></div>
+          <div class="trust-text"><h4>Doorstep Delivery</h4><p>Fast dispatch on all orders</p></div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon"><i class="fa-solid fa-shield-halved"></i></div>
+          <div class="trust-text"><h4>Secure Payments</h4><p>Razorpay UPI, Cards & COD</p></div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon"><i class="fa-solid fa-rotate-left"></i></div>
+          <div class="trust-text"><h4>7-Day Easy Returns</h4><p>Hassle-free replacement</p></div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon"><i class="fa-solid fa-headset"></i></div>
+          <div class="trust-text"><h4>24/7 Support</h4><p>WhatsApp & Email assistance</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Categories -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">Shop by Category</h2>
+          <p class="section-subtitle">Browse hand-picked essentials tailored to your lifestyle.</p>
+        </div>
+        <a href="shop.html" class="section-link">All Categories <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="category-grid">
+        <a href="shop.html?category=Electronics" class="category-card">
+          <div class="category-img"><img src="https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=500&q=80" alt="Electronics"></div>
+          <h3>Electronics</h3>
+        </a>
+        <a href="shop.html?category=Fashion" class="category-card">
+          <div class="category-img"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=500&q=80" alt="Fashion"></div>
+          <h3>Fashion</h3>
+        </a>
+        <a href="shop.html?category=Footwear" class="category-card">
+          <div class="category-img"><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=500&q=80" alt="Footwear"></div>
+          <h3>Footwear</h3>
+        </a>
+        <a href="shop.html?category=Accessories" class="category-card">
+          <div class="category-img"><img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=500&q=80" alt="Accessories"></div>
+          <h3>Accessories</h3>
+        </a>
+        <a href="shop.html?category=Home+Decor" class="category-card">
+          <div class="category-img"><img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=500&q=80" alt="Home Decor"></div>
+          <h3>Home Decor</h3>
+        </a>
+        <a href="shop.html?category=Beauty" class="category-card">
+          <div class="category-img"><img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=500&q=80" alt="Beauty"></div>
+          <h3>Beauty</h3>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trending Products -->
+  <section class="section" style="padding-top:16px;">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">Trending Now</h2>
+          <p class="section-subtitle">Most-loved picks flying off our shelves this week.</p>
+        </div>
+        <a href="shop.html" class="section-link">View All <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div id="trendingGrid" class="product-grid"></div>
+    </div>
+  </section>
+
+  <!-- Best-Selling Products -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">Best Sellers</h2>
+          <p class="section-subtitle">Top-rated essentials backed by verified customer reviews.</p>
+        </div>
+        <a href="shop.html" class="section-link">Shop Best Sellers <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div id="bestsellerGrid" class="product-grid"></div>
+    </div>
+  </section>
+
+  <!-- Full-Width Promotional Banner -->
+  <section class="section" style="padding-top:0;padding-bottom:16px;">
+    <div class="container">
+      <div class="full-banner">
+        <div>
+          <h2>Upgrade Your Everyday Setup</h2>
+          <p>Save up to 30% on curated audio gear, smartwatches, and modern home accents. Limited-time seasonal pricing while stocks last.</p>
+          <a href="shop.html" class="btn btn-light">Claim Your Deal <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <i class="fa-solid fa-tags" style="font-size:5rem;opacity:0.25;"></i>
+      </div>
+    </div>
+  </section>
+
+  <!-- New Arrivals -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">New Arrivals</h2>
+          <p class="section-subtitle">Freshly added styles and gear for the new season.</p>
+        </div>
+        <a href="shop.html" class="section-link">Explore New <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div id="newArrivalsGrid" class="product-grid"></div>
+    </div>
+  </section>
+
+  <!-- Special Offers -->
+  <section class="section" id="special-offers">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">Special Offers</h2>
+          <p class="section-subtitle">Handpicked discounts you won’t want to miss.</p>
+        </div>
+        <a href="shop.html" class="section-link">See All Deals <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div id="specialOffersGrid" class="product-grid"></div>
+    </div>
+  </section>
+
+  <!-- Customer Testimonials -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">Trusted by Happy Customers</h2>
+          <p class="section-subtitle">Real feedback from shoppers across India.</p>
+        </div>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="testimonial-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          <p class="testimonial-text">"The Sony headphones arrived sealed in perfect condition within 3 days. Checkout with UPI was instant and I got order updates on email right away."</p>
+          <div class="testimonial-author">Aarav Sharma</div>
+          <div class="testimonial-meta">Verified Buyer • Delhi</div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          <p class="testimonial-text">"Loved the minimalist ceramic vase set and soy candles. Packaging was super sturdy and the quality genuinely feels premium."</p>
+          <div class="testimonial-author">Priya Verma</div>
+          <div class="testimonial-meta">Verified Buyer • Bengaluru</div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></div>
+          <p class="testimonial-text">"Finally an e-commerce store with honest pricing and fast customer support. Exchanged a shoe size smoothly with zero headache."</p>
+          <div class="testimonial-author">Rohan Kulkarni</div>
+          <div class="testimonial-meta">Verified Buyer • Pune</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="section" style="padding-top:16px;">
+    <div class="container">
+      <div class="newsletter-box">
+        <h2>Stay in the Loop</h2>
+        <p>Subscribe for early access to product launches, exclusive discount codes, and curated seasonal edits.</p>
+        <form id="newsletterForm" class="newsletter-form">
+          <input type="email" placeholder="Enter your email address" required>
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="footer-brand">TRIYATRI-TRADERS</a>
+          <p style="font-size:0.9rem;color:#94a3b8;max-width:300px;">Modern commercial e-commerce platform offering curated electronics, fashion, footwear, home decor, and beauty essentials.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="shop.html">All Products</a></li>
+            <li><a href="shop.html?category=Electronics">Electronics</a></li>
+            <li><a href="shop.html?category=Fashion">Fashion</a></li>
+            <li><a href="shop.html?category=Footwear">Footwear</a></li>
+            <li><a href="shop.html?category=Home+Decor">Home Decor</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Customer Care</h4>
+          <ul>
+            <li><a href="customer/dashboard.html">My Account</a></li>
+            <li><a href="customer/orders.html">Track Order</a></li>
+            <li><a href="wishlist.html">Wishlist</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="about.html">About Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Policies</h4>
+          <ul>
+            <li><a href="about.html#privacy">Privacy Policy</a></li>
+            <li><a href="about.html#terms">Terms & Conditions</a></li>
+            <li><a href="about.html#shipping">Shipping Policy</a></li>
+            <li><a href="about.html#returns">Return & Refund Policy</a></li>
+            <li><a href="admin/login.html">Admin Portal</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 TRIYATRI-TRADERS. All rights reserved.</span>
+        <span>Payments secured by Razorpay • Notifications via WhatsApp Cloud API & SMTP</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/products.js"></script>
+</body>
+</html>

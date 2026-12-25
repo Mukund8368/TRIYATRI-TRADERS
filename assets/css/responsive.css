@@ -1,0 +1,92 @@
+/* ==========================================================================
+   TRIYATRI-TRADERS - RESPONSIVE BREAKPOINTS (Mobile-First Safe Refinements)
+   ========================================================================== */
+
+@media (max-width: 1120px) {
+  .category-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .product-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+  }
+  .hero-side {
+    flex-direction: row;
+  }
+  .trust-bar {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .shop-layout {
+    grid-template-columns: 1fr;
+  }
+  .filter-sidebar {
+    position: static;
+  }
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+  .full-banner {
+    flex-direction: column;
+    text-align: center;
+    padding: 36px 24px;
+  }
+}
+
+@media (max-width: 680px) {
+  .header-inner {
+    flex-wrap: wrap;
+    height: auto;
+    padding: 12px 0;
+  }
+  .header-search {
+    order: 3;
+    max-width: 100%;
+    flex-basis: 100%;
+    margin-top: 6px;
+  }
+  .action-link span.action-text {
+    display: none;
+  }
+  .mobile-menu-btn {
+    display: inline-flex;
+  }
+  .hero-content {
+    padding: 28px 22px;
+  }
+  .hero-content h1 {
+    font-size: 1.9rem;
+  }
+  .hero-side {
+    flex-direction: column;
+  }
+  .category-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+  .product-body {
+    padding: 12px;
+  }
+  .trust-bar {
+    grid-template-columns: 1fr;
+  }
+  .newsletter-box {
+    padding: 28px 18px;
+  }
+  .newsletter-form {
+    flex-direction: column;
+  }
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Cart — TRIYATRI-TRADERS</title>
+  <meta name="description" content="Review items in your TRIYATRI-TRADERS shopping cart, apply coupon codes, and proceed to secure checkout.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <link rel="stylesheet" href="assets/css/cart.css">
+</head>
+<body>
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    Free doorstep delivery on orders above ₹999 • Use code <strong>WELCOME10</strong> for 10% off.
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="index.html" class="brand-logo">
+          <span class="brand-logo-icon"><img src="TRIYATRI-TRADERS-LOGO_.jpeg" alt=""></span>
+          <span>TRIYATRI-TRADERS</span>
+        </a>
+
+        <div class="header-search">
+          <form id="globalSearchForm">
+            <input type="text" id="globalSearchInput" placeholder="Search for headphones, watches, sneakers..." autocomplete="off">
+            <button type="submit" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+          </form>
+          <div id="searchSuggestions" class="search-suggestions"></div>
+        </div>
+
+        <div class="header-actions">
+          <a href="account.html" class="action-link">
+            <i class="fa-regular fa-user"></i>
+            <span class="action-text">Account</span>
+          </a>
+          <a href="wishlist.html" class="action-link">
+            <i class="fa-regular fa-heart"></i>
+            <span class="badge-count js-wishlist-count">0</span>
+            <span class="action-text">Wishlist</span>
+          </a>
+          <a href="cart.html" class="action-link" style="color: var(--color-accent);">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span class="badge-count js-cart-count">0</span>
+            <span class="action-text">Cart</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <nav class="main-nav">
+      <div class="container">
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="shop.html">All Products</a>
+          <a href="shop.html?category=Electronics">Electronics</a>
+          <a href="shop.html?category=Fashion">Fashion</a>
+          <a href="shop.html?category=Footwear">Footwear</a>
+          <a href="shop.html?category=Accessories">Accessories</a>
+          <a href="shop.html?category=Home+Decor">Home Decor</a>
+          <a href="shop.html?category=Beauty">Beauty</a>
+          <a href="account.html">My Account</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Cart Section -->
+  <main class="cart-page">
+    <div class="container">
+      <div class="cart-breadcrumb">
+        <a href="index.html">Home</a> <i class="fa-solid fa-chevron-right"></i> <span>Shopping Cart</span>
+      </div>
+
+      <div class="cart-page-header">
+        <div>
+          <h1 class="section-title">Shopping Cart</h1>
+          <p class="section-subtitle" id="cartItemCountText">0 items in your cart</p>
+        </div>
+        <button class="btn btn-outline btn-sm" id="clearCartBtn" style="color: var(--color-danger); border-color: #fecaca;">
+          <i class="fa-regular fa-trash-can"></i> Clear Cart
+        </button>
+      </div>
+
+      <!-- Empty Cart View -->
+      <div class="cart-empty hidden" id="cartEmptyState">
+        <div class="cart-empty-icon"><i class="fa-solid fa-cart-shopping"></i></div>
+        <h2>Your cart is empty</h2>
+        <p>Looks like you haven’t added any products yet. Explore our latest collection and find something you love.</p>
+        <a href="shop.html" class="btn btn-primary">
+          <i class="fa-solid fa-arrow-left"></i> Start Shopping
+        </a>
+      </div>
+
+      <!-- Active Cart Layout -->
+      <div class="cart-layout" id="cartMainLayout">
+        <!-- Left: Cart Items List -->
+        <section class="cart-items-panel">
+          <div class="cart-table-header">
+            <span>Product</span>
+            <span>Price</span>
+            <span>Quantity</span>
+            <span>Total</span>
+            <span></span>
+          </div>
+          <div id="cartItemsContainer"></div>
+
+          <div class="cart-bottom-actions">
+            <a href="shop.html" class="btn btn-outline btn-sm">
+              <i class="fa-solid fa-arrow-left"></i> Continue Shopping
+            </a>
+            <span class="free-ship-note" id="freeShippingNotice"></span>
+          </div>
+        </section>
+
+        <!-- Right: Order Summary & Coupon -->
+        <aside class="cart-summary-card">
+          <h2>Order Summary</h2>
+
+          <!-- Coupon Input -->
+          <div class="coupon-box">
+            <label for="couponInput">Have a coupon code?</label>
+            <div class="coupon-input-group">
+              <input type="text" id="couponInput" placeholder="Enter code (e.g. WELCOME10)" autocomplete="off">
+              <button type="button" class="btn btn-primary btn-sm" id="applyCouponBtn">Apply</button>
+            </div>
+            <div class="coupon-feedback" id="couponFeedback"></div>
+            <div class="applied-coupon hidden" id="appliedCouponChip">
+              <span id="appliedCouponText"><i class="fa-solid fa-tag"></i> WELCOME10</span>
+              <button type="button" id="removeCouponBtn" aria-label="Remove coupon"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <p class="coupon-hints">Try: <strong>WELCOME10</strong> (10% off), <strong>SAVE200</strong> (₹200 off on ₹1,999+), <strong>FREESHIP</strong></p>
+          </div>
+
+          <!-- Totals Breakdown -->
+          <div class="summary-rows">
+            <div class="summary-row">
+              <span>Subtotal</span>
+              <strong id="summarySubtotal">₹0</strong>
+            </div>
+            <div class="summary-row discount-row hidden" id="summaryDiscountRow">
+              <span>Discount</span>
+              <strong id="summaryDiscount">-₹0</strong>
+            </div>
+            <div class="summary-row">
+              <span>Shipping</span>
+              <strong id="summaryShipping">₹0</strong>
+            </div>
+            <div class="summary-row">
+              <span>Estimated GST (18%)</span>
+              <strong id="summaryTax">₹0</strong>
+            </div>
+            <div class="summary-divider"></div>
+            <div class="summary-row summary-total">
+              <span>Total Payable</span>
+              <strong id="summaryTotal">₹0</strong>
+            </div>
+          </div>
+
+          <a href="checkout.html" class="btn btn-accent btn-block checkout-btn" id="proceedCheckoutBtn">
+            Proceed to Checkout <i class="fa-solid fa-arrow-right"></i>
+          </a>
+
+          <div class="summary-trust">
+            <div><i class="fa-solid fa-shield-halved"></i> 100% Secure Razorpay Checkout</div>
+            <div><i class="fa-solid fa-rotate-left"></i> 7-Day Easy Return & Replacement</div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none;padding-top:0;">
+        <span>© 2026 TRIYATRI-TRADERS. All rights reserved.</span>
+        <a href="shop.html" style="color:#93c5fd;">Back to Shop</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/cart.js"></script>
+</body>
+</html>

@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout — TRIYATRI-TRADERS</title>
+  <meta name="description" content="Complete your TRIYATRI-TRADERS order securely with Razorpay UPI, Cards, Net Banking, or Cash on Delivery.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <link rel="stylesheet" href="assets/css/checkout.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="index.html" class="brand-logo">
+          <span class="brand-logo-icon"><i class="fa-solid fa-bag-shopping"></i></span>
+          <span>TRIYATRI-TRADERS</span>
+        </a>
+
+        <div class="checkout-secure-badge">
+          <i class="fa-solid fa-lock"></i> Secure Checkout
+        </div>
+
+        <div class="header-actions">
+          <a href="cart.html" class="action-link">
+            <i class="fa-solid fa-arrow-left"></i>
+            <span class="action-text">Back to Cart</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Checkout Section -->
+  <main class="checkout-page">
+    <div class="container">
+      <div class="checkout-breadcrumb">
+        <a href="index.html">Home</a> <i class="fa-solid fa-chevron-right"></i>
+        <a href="cart.html">Cart</a> <i class="fa-solid fa-chevron-right"></i>
+        <span>Checkout</span>
+      </div>
+
+      <!-- Empty Cart Guard -->
+      <div class="checkout-empty hidden" id="checkoutEmptyState">
+        <div class="checkout-empty-icon"><i class="fa-solid fa-cart-shopping"></i></div>
+        <h2>Your cart is empty</h2>
+        <p>Please add at least one product to your cart before proceeding to checkout.</p>
+        <a href="shop.html" class="btn btn-primary">Explore Products</a>
+      </div>
+
+      <!-- Active Checkout Layout -->
+      <form id="checkoutForm" class="checkout-layout">
+        <!-- Left Column: Customer Info, Address & Payment -->
+        <section class="checkout-form-column">
+
+          <!-- 1. Contact Information -->
+          <div class="checkout-card">
+            <div class="checkout-card-title">
+              <span class="step-num">1</span>
+              <h2>Contact Information</h2>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="custName">Full Name *</label>
+                <input type="text" id="custName" required placeholder="Enter full name">
+              </div>
+              <div class="form-group">
+                <label for="custPhone">Mobile Number *</label>
+                <input type="tel" id="custPhone" required maxlength="10" pattern="[0-9]{10}" placeholder="10-digit mobile number">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="custEmail">Email Address *</label>
+              <input type="email" id="custEmail" required placeholder="you@example.com">
+              <small class="field-hint">Order confirmation & invoice will be sent here.</small>
+            </div>
+          </div>
+
+          <!-- 2. Delivery Address -->
+          <div class="checkout-card">
+            <div class="checkout-card-title">
+              <span class="step-num">2</span>
+              <h2>Delivery Address</h2>
+            </div>
+
+            <!-- Saved Addresses Quick Pick (Auto-loaded from Account) -->
+            <div id="savedAddressesWrap" class="saved-addresses-wrap hidden">
+              <p class="saved-addr-label">Select a saved address:</p>
+              <div id="savedAddressesList" class="saved-addr-list"></div>
+            </div>
+
+            <div class="form-group">
+              <label for="shipAddress">Complete Street Address / House No. / Landmark *</label>
+              <textarea id="shipAddress" rows="2" required placeholder="Flat/House No., Street, Area, Landmark"></textarea>
+            </div>
+
+            <div class="form-row form-row-3">
+              <div class="form-group">
+                <label for="shipCity">City *</label>
+                <input type="text" id="shipCity" required placeholder="City">
+              </div>
+              <div class="form-group">
+                <label for="shipState">State *</label>
+                <input type="text" id="shipState" required placeholder="State">
+              </div>
+              <div class="form-group">
+                <label for="shipPincode">Pincode *</label>
+                <input type="text" id="shipPincode" required maxlength="6" pattern="[0-9]{6}" placeholder="110001">
+              </div>
+            </div>
+
+            <div class="form-group" style="margin-bottom:0;">
+              <label for="deliveryNotes">Delivery Instructions (Optional)</label>
+              <input type="text" id="deliveryNotes" placeholder="e.g., Call before delivery, leave with security">
+            </div>
+          </div>
+
+          <!-- 3. Payment Method -->
+          <div class="checkout-card">
+            <div class="checkout-card-title">
+              <span class="step-num">3</span>
+              <h2>Payment Method</h2>
+            </div>
+
+            <div class="payment-options">
+              <label class="payment-option selected">
+                <input type="radio" name="paymentMethod" value="UPI" checked>
+                <div class="payment-option-body">
+                  <div class="payment-option-title">
+                    <i class="fa-solid fa-mobile-screen-button"></i> UPI (Google Pay, PhonePe, Paytm)
+                  </div>
+                  <p>Fast and secure payment via Razorpay gateway.</p>
+                </div>
+              </label>
+
+              <label class="payment-option">
+                <input type="radio" name="paymentMethod" value="Card">
+                <div class="payment-option-body">
+                  <div class="payment-option-title">
+                    <i class="fa-regular fa-credit-card"></i> Credit / Debit Card
+                  </div>
+                  <p>Visa, Mastercard, RuPay supported via Razorpay.</p>
+                </div>
+              </label>
+
+              <label class="payment-option">
+                <input type="radio" name="paymentMethod" value="NetBanking">
+                <div class="payment-option-body">
+                  <div class="payment-option-title">
+                    <i class="fa-solid fa-building-columns"></i> Net Banking
+                  </div>
+                  <p>All major Indian banks supported.</p>
+                </div>
+              </label>
+
+              <label class="payment-option">
+                <input type="radio" name="paymentMethod" value="COD">
+                <div class="payment-option-body">
+                  <div class="payment-option-title">
+                    <i class="fa-solid fa-money-bill-wave"></i> Cash on Delivery (COD)
+                  </div>
+                  <p>Pay in cash or UPI when your order arrives at your doorstep.</p>
+                </div>
+              </label>
+            </div>
+          </div>
+
+        </section>
+
+        <!-- Right Column: Sticky Order Summary -->
+        <aside class="checkout-summary-card">
+          <h2>Order Summary</h2>
+
+          <div id="checkoutItemsList" class="checkout-items-list"></div>
+
+          <div class="summary-rows">
+            <div class="summary-row">
+              <span>Subtotal</span>
+              <strong id="coSubtotal">₹0</strong>
+            </div>
+            <div class="summary-row discount-row hidden" id="coDiscountRow">
+              <span>Discount (<span id="coCouponName"></span>)</span>
+              <strong id="coDiscount">-₹0</strong>
+            </div>
+            <div class="summary-row">
+              <span>Shipping</span>
+              <strong id="coShipping">₹0</strong>
+            </div>
+            <div class="summary-row">
+              <span>Estimated GST (18%)</span>
+              <strong id="coTax">₹0</strong>
+            </div>
+            <div class="summary-divider"></div>
+            <div class="summary-row summary-total">
+              <span>Total Payable</span>
+              <strong id="coTotal">₹0</strong>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-accent btn-block place-order-btn" id="placeOrderBtn">
+            <i class="fa-solid fa-lock"></i> Place Order
+          </button>
+
+          <p class="checkout-legal">
+            By placing your order, you agree to TRIYATRI-TRADERS's
+            <a href="about.html#terms">Terms & Conditions</a> and
+            <a href="about.html#privacy">Privacy Policy</a>.
+          </p>
+        </aside>
+      </form>
+    </div>
+  </main>
+
+  <!-- Order Processing / Success Modal -->
+  <div class="modal-backdrop hidden" id="orderSuccessModal">
+    <div class="modal-box success-modal">
+      <div class="success-icon"><i class="fa-solid fa-circle-check"></i></div>
+      <h2>Order Placed Successfully!</h2>
+      <p>Thank you for shopping with TRIYATRI-TRADERS. Your order has been saved.</p>
+      <div class="success-order-id">Order ID: <strong id="confirmedOrderId">#ORD00000</strong></div>
+      <div class="success-meta" id="confirmedOrderMeta"></div>
+      <div class="success-actions">
+        <a href="account.html" class="btn btn-primary">View My Orders</a>
+        <a href="shop.html" class="btn btn-outline">Continue Shopping</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none;padding-top:0;">
+        <span>© 2026 TRIYATRI-TRADERS. All rights reserved.</span>
+        <span>Payments secured by Razorpay • Encrypted Checkout</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Razorpay Checkout SDK (used in live/test mode when backend order_id is connected) -->
+  <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/cart.js"></script>
+  <script src="assets/js/checkout.js"></script>
+</body>
+</html>
