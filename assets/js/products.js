@@ -363,7 +363,7 @@ window.CATALOG_PRODUCTS = [
   },
   {
     id: 22,
-    name: "Minimalist Leather Chronograph Watch",
+    name: "Cute Little Bubu Keycahin",
     category: "Accessories",
     brand: "Fossil",
     price: 7495,
@@ -378,7 +378,7 @@ window.CATALOG_PRODUCTS = [
   },
   {
     id: 23,
-    name: "Minimalist Leather Chronograph Watch",
+    name: "Cute Duck Keychain",
     category: "Accessories",
     brand: "Fossil",
     price: 7495,
@@ -395,7 +395,7 @@ window.CATALOG_PRODUCTS = [
   },
   {
     id: 24,
-    name: "Minimalist Leather Chronograph Watch",
+    name: "Cute Little Minions Keychain",
     category: "Accessories",
     brand: "Fossil",
     price: 7495,
@@ -412,7 +412,7 @@ window.CATALOG_PRODUCTS = [
   },
   {
     id: 25,
-    name: "Minimalist Leather Chronograph Watch",
+    name: "Cute Little Octopus Keychain",
     category: "Accessories",
     brand: "Fossil",
     price: 7495,
@@ -429,7 +429,7 @@ window.CATALOG_PRODUCTS = [
   },
   {
     id: 26,
-    name: "Minimalist Leather Chronograph Watch",
+    name: "Cute Little Turtoise Keychain",
     category: "Accessories",
     brand: "Fossil",
     price: 7495,
@@ -446,7 +446,7 @@ window.CATALOG_PRODUCTS = [
   },
   {
     id: 27,
-    name: "Minimalist Leather Chronograph Watch",
+    name: "Cute Rabbit Keycahin",
     category: "Accessories",
     brand: "Fossil",
     price: 7495,
@@ -463,7 +463,7 @@ window.CATALOG_PRODUCTS = [
   },
   {
     id: 28,
-    name: "Minimalist Leather Chronograph Watch",
+    name: "Evill Eye Keychain",
     category: "Accessories",
     brand: "Fossil",
     price: 7495,
@@ -480,7 +480,7 @@ window.CATALOG_PRODUCTS = [
   },
   {
     id: 29,
-    name: "Minimalist Leather Chronograph Watch",
+    name: "Flower Bookey Keychain",
     category: "Accessories",
     brand: "Fossil",
     price: 7495,
@@ -497,7 +497,7 @@ window.CATALOG_PRODUCTS = [
   },
   {
     id: 30,
-    name: "Minimalist Leather Chronograph Watch",
+    name: "Flower Bottle Stylish",
     category: "Accessories",
     brand: "Fossil",
     price: 7495,
@@ -514,7 +514,7 @@ window.CATALOG_PRODUCTS = [
   },
   {
     id: 31,
-    name: "Minimalist Leather Chronograph Watch",
+    name: "Ice Cream Cute Keycahin",
     category: "Accessories",
     brand: "Fossil",
     price: 7495,
@@ -531,7 +531,7 @@ window.CATALOG_PRODUCTS = [
   },
   {
     id: 32,
-    name: "Minimalist Leather Chronograph Watch",
+    name: "Little Bookey Cute Keycahin",
     category: "Accessories",
     brand: "Fossil",
     price: 7495,
@@ -548,7 +548,7 @@ window.CATALOG_PRODUCTS = [
   },
   {
     id: 33,
-    name: "Minimalist Leather Chronograph Watch",
+    name: "Little Dck Keychain",
     category: "Accessories",
     brand: "Fossil",
     price: 7495,
@@ -565,7 +565,7 @@ window.CATALOG_PRODUCTS = [
   },
   {
     id: 34,
-    name: "Minimalist Leather Chronograph Watch",
+    name: "Little Duck Keycahin",
     category: "Accessories",
     brand: "Fossil",
     price: 7495,
@@ -582,7 +582,7 @@ window.CATALOG_PRODUCTS = [
   },
   {
     id: 35,
-    name: "Minimalist Leather Chronograph Watch",
+    name: "Little Spider Man Keychain",
     category: "Accessories",
     brand: "Fossil",
     price: 7495,
@@ -599,7 +599,7 @@ window.CATALOG_PRODUCTS = [
   },
   {
     id: 36,
-    name: "Minimalist Leather Chronograph Watch",
+    name: "Love you Forever Red heart keychain",
     category: "Accessories",
     brand: "Fossil",
     price: 7495,
@@ -616,7 +616,7 @@ window.CATALOG_PRODUCTS = [
   },
   {
     id: 37,
-    name: "Minimalist Leather Chronograph Watch",
+    name: "StrawBerry Keychain",
     category: "Accessories",
     brand: "Fossil",
     price: 7495,
@@ -633,7 +633,7 @@ window.CATALOG_PRODUCTS = [
   },
   {
     id: 38,
-    name: "Minimalist Leather Chronograph Watch",
+    name: "White Flower Keychain",
     category: "Accessories",
     brand: "Fossil",
     price: 7495,
@@ -667,7 +667,7 @@ window.CATALOG_PRODUCTS = [
   },
   {
     id: 40,
-    name: "Minimalist Leather Chronograph Watch",
+    name: "Small Nuts Cute Keycahin",
     category: "Accessories",
     brand: "Fossil",
     price: 7495,
@@ -684,7 +684,7 @@ window.CATALOG_PRODUCTS = [
   },
   {
     id: 41,
-    name: "Minimalist Leather Chronograph Watch",
+    name: "Evil-Eye keycahin Mirrored",
     category: "Accessories",
     brand: "Fossil",
     price: 7495,
@@ -701,7 +701,7 @@ window.CATALOG_PRODUCTS = [
   },
   {
     id: 42,
-    name: "Minimalist Leather Chronograph Watch",
+    name: "Black Handbag For Women",
     category: "Accessories",
     brand: "Fossil",
     price: 7495,
@@ -712,13 +712,13 @@ window.CATALOG_PRODUCTS = [
     badge: "new",
     image: "assets/images/products/prod-03.jpg",
     fallbackImage:
-      "",
+      "assets/product_images/Black Handbag For Women.jpeg",
     description:
       "Classic tan Italian leather strap paired with a brushed stainless steel case and water resistance up to 50m.",
   },
   {
     id: 43,
-    name: "Minimalist Leather Chronograph Watch",
+    name: "Cute Small Black Purse",
     category: "Accessories",
     brand: "Fossil",
     price: 7495,
@@ -729,13 +729,13 @@ window.CATALOG_PRODUCTS = [
     badge: "new",
     image: "assets/images/products/prod-03.jpg",
     fallbackImage:
-      "",
+      "assets/product_images/Cute Small Black Purse.jpeg",
     description:
       "Classic tan Italian leather strap paired with a brushed stainless steel case and water resistance up to 50m.",
   },
   {
     id: 44,
-    name: "Minimalist Leather Chronograph Watch",
+    name: "Small Purse",
     category: "Accessories",
     brand: "Fossil",
     price: 7495,
@@ -746,13 +746,13 @@ window.CATALOG_PRODUCTS = [
     badge: "new",
     image: "assets/images/products/prod-03.jpg",
     fallbackImage:
-      "",
+      "assets/product_images/Small Purse.jpeg",
     description:
       "Classic tan Italian leather strap paired with a brushed stainless steel case and water resistance up to 50m.",
   },
   {
     id: 45,
-    name: "Minimalist Leather Chronograph Watch",
+    name: "Brown Pocket Purse For Men",
     category: "Accessories",
     brand: "Fossil",
     price: 7495,
@@ -763,13 +763,13 @@ window.CATALOG_PRODUCTS = [
     badge: "new",
     image: "assets/images/products/prod-03.jpg",
     fallbackImage:
-      "",
+      "assets/product_images/Brown Pocket Purse For Men.jpeg",
     description:
       "Classic tan Italian leather strap paired with a brushed stainless steel case and water resistance up to 50m.",
   },
   {
     id: 46,
-    name: "Minimalist Leather Chronograph Watch",
+    name: "Men Leather MultiCards Purse",
     category: "Accessories",
     brand: "Fossil",
     price: 7495,
@@ -780,13 +780,13 @@ window.CATALOG_PRODUCTS = [
     badge: "new",
     image: "assets/images/products/prod-03.jpg",
     fallbackImage:
-      "",
+      "assets/product_images/Men Leather MultiCards Purse.jpeg",
     description:
       "Classic tan Italian leather strap paired with a brushed stainless steel case and water resistance up to 50m.",
   },
   {
     id: 47,
-    name: "Minimalist Leather Chronograph Watch",
+    name: "Small Bag Purse For Men",
     category: "Accessories",
     brand: "Fossil",
     price: 7495,
@@ -797,13 +797,13 @@ window.CATALOG_PRODUCTS = [
     badge: "new",
     image: "assets/images/products/prod-03.jpg",
     fallbackImage:
-      "",
+      "assets/product_images/Small Bag Purse For Men.jpeg",
     description:
       "Classic tan Italian leather strap paired with a brushed stainless steel case and water resistance up to 50m.",
   },
   {
     id: 48,
-    name: "Minimalist Leather Chronograph Watch",
+    name: "Men's Watch Silver",
     category: "Accessories",
     brand: "Fossil",
     price: 7495,
@@ -814,13 +814,13 @@ window.CATALOG_PRODUCTS = [
     badge: "new",
     image: "assets/images/products/prod-03.jpg",
     fallbackImage:
-      "",
+      "assets/product_images/Men_Watch_Silver.jpeg",
     description:
       "Classic tan Italian leather strap paired with a brushed stainless steel case and water resistance up to 50m.",
   },
   {
     id: 49,
-    name: "Minimalist Leather Chronograph Watch",
+    name: "Men's Classic Watch",
     category: "Accessories",
     brand: "Fossil",
     price: 7495,
@@ -831,13 +831,13 @@ window.CATALOG_PRODUCTS = [
     badge: "new",
     image: "assets/images/products/prod-03.jpg",
     fallbackImage:
-      "",
+      "assets/product_images/Men Classic Watch.jpeg",
     description:
       "Classic tan Italian leather strap paired with a brushed stainless steel case and water resistance up to 50m.",
   },
   {
     id: 50,
-    name: "Minimalist Leather Chronograph Watch",
+    name: "Cute Hair Clips Small",
     category: "Accessories",
     brand: "Fossil",
     price: 7495,
@@ -848,7 +848,7 @@ window.CATALOG_PRODUCTS = [
     badge: "new",
     image: "assets/images/products/prod-03.jpg",
     fallbackImage:
-      "",
+      "assets/product_images/Cute Hair Clips Small.jpeg",
     description:
       "Classic tan Italian leather strap paired with a brushed stainless steel case and water resistance up to 50m.",
   },
