@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Account — VelaStore</title>
+  <meta name="description" content="Create your free VelaStore account to save addresses, manage your wishlist, and track every order easily.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <link rel="stylesheet" href="assets/css/auth.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="index.html" class="brand-logo">
+          <span class="brand-logo-icon"><i class="fa-solid fa-bag-shopping"></i></span>
+          <span>VelaStore</span>
+        </a>
+
+        <div class="header-actions">
+          <a href="shop.html" class="action-link">
+            <i class="fa-solid fa-store"></i>
+            <span class="action-text">Shop</span>
+          </a>
+          <a href="wishlist.html" class="action-link">
+            <i class="fa-regular fa-heart"></i>
+            <span class="badge-count js-wishlist-count">0</span>
+            <span class="action-text">Wishlist</span>
+          </a>
+          <a href="cart.html" class="action-link">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span class="badge-count js-cart-count">0</span>
+            <span class="action-text">Cart</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Register Section -->
+  <main class="auth-page">
+    <div class="container">
+      <div class="auth-wrapper">
+        <!-- Left Brand Panel -->
+        <aside class="auth-brand-panel">
+          <div>
+            <span class="auth-badge">Join VelaStore</span>
+            <h1>Create your free shopping account</h1>
+            <p>Sign up in seconds to unlock saved addresses, faster checkout, order history, and exclusive offers.</p>
+          </div>
+          <ul class="auth-perks">
+            <li><i class="fa-solid fa-circle-check"></i> Use code <strong>WELCOME10</strong> for 10% off</li>
+            <li><i class="fa-solid fa-circle-check"></i> Sync wishlist & cart across visits</li>
+            <li><i class="fa-solid fa-circle-check"></i> Instant email & WhatsApp order alerts</li>
+          </ul>
+        </aside>
+
+        <!-- Right Form Card -->
+        <section class="auth-card">
+          <div class="auth-card-header">
+            <h2>Create Account</h2>
+            <p>Fill in your details below to get started.</p>
+          </div>
+
+          <div class="auth-alert hidden" id="registerAlert"></div>
+
+          <form id="registerForm" class="auth-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="regFirstName">First Name *</label>
+                <input type="text" id="regFirstName" required placeholder="First name" autocomplete="given-name">
+              </div>
+              <div class="form-group">
+                <label for="regLastName">Last Name *</label>
+                <input type="text" id="regLastName" required placeholder="Last name" autocomplete="family-name">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="regEmail">Email Address *</label>
+              <div class="input-icon-wrap">
+                <i class="fa-regular fa-envelope"></i>
+                <input type="email" id="regEmail" required placeholder="you@example.com" autocomplete="email">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="regPhone">Mobile Number *</label>
+              <div class="input-icon-wrap">
+                <i class="fa-solid fa-phone"></i>
+                <input type="tel" id="regPhone" required maxlength="10" pattern="[0-9]{10}" placeholder="10-digit mobile number" autocomplete="tel">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="regPassword">Password *</label>
+                <div class="input-icon-wrap">
+                  <i class="fa-solid fa-lock"></i>
+                  <input type="password" id="regPassword" required minlength="6" placeholder="Min. 6 chars" autocomplete="new-password">
+                  <button type="button" class="toggle-password" data-target="regPassword" aria-label="Show password">
+                    <i class="fa-regular fa-eye"></i>
+                  </button>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="regConfirmPassword">Confirm Password *</label>
+                <div class="input-icon-wrap">
+                  <i class="fa-solid fa-lock"></i>
+                  <input type="password" id="regConfirmPassword" required minlength="6" placeholder="Re-enter password" autocomplete="new-password">
+                </div>
+              </div>
+            </div>
+
+            <label class="checkbox-row">
+              <input type="checkbox" id="acceptTerms" required>
+              <span>I agree to the <a href="about.html#terms">Terms & Conditions</a> and <a href="about.html#privacy">Privacy Policy</a></span>
+            </label>
+
+            <button type="submit" class="btn btn-accent btn-block auth-submit-btn" id="registerSubmitBtn">
+              <i class="fa-solid fa-user-plus"></i> Create Account
+            </button>
+          </form>
+
+          <p class="auth-switch">
+            Already have an account? <a href="login.html">Sign in here</a>
+          </p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none;padding-top:0;">
+        <span>© 2026 VelaStore. All rights reserved.</span>
+        <a href="index.html" style="color:#93c5fd;">Back to Home</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/auth.js"></script>
+</body>
+</html>
