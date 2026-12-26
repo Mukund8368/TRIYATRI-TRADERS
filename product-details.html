@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details — TRIYATRI-TRADERS</title>
+  <meta name="description" content="View full product specifications, customer reviews, stock availability, and pricing on TRIYATRI-TRADERS.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <link rel="stylesheet" href="assets/css/product-details.css">
+</head>
+<body>
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    Free doorstep delivery on orders above ₹999 • Use code <strong>WELCOME10</strong> for 10% off.
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="index.html" class="brand-logo">
+          <span class="brand-logo-icon"><img src="TRIYATRI-TRADERS-LOGO_.jpeg" alt=""></span>
+          <span>TRIYATRI-TRADERS</span>
+        </a>
+
+        <div class="header-search">
+          <form id="globalSearchForm">
+            <input type="text" id="globalSearchInput" placeholder="Search for headphones, watches, sneakers..." autocomplete="off">
+            <button type="submit" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+          </form>
+          <div id="searchSuggestions" class="search-suggestions"></div>
+        </div>
+
+        <div class="header-actions">
+          <a href="account.html" class="action-link">
+            <i class="fa-regular fa-user"></i>
+            <span class="action-text">Account</span>
+          </a>
+          <a href="wishlist.html" class="action-link">
+            <i class="fa-regular fa-heart"></i>
+            <span class="badge-count js-wishlist-count">0</span>
+            <span class="action-text">Wishlist</span>
+          </a>
+          <a href="cart.html" class="action-link">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span class="badge-count js-cart-count">0</span>
+            <span class="action-text">Cart</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <nav class="main-nav">
+      <div class="container">
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="shop.html">All Products</a>
+          <a href="shop.html?category=Electronics">Electronics</a>
+          <a href="shop.html?category=Fashion">Fashion</a>
+          <a href="shop.html?category=Footwear">Footwear</a>
+          <a href="shop.html?category=Accessories">Accessories</a>
+          <a href="shop.html?category=Home+Decor">Home Decor</a>
+          <a href="shop.html?category=Beauty">Beauty</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Product Details -->
+  <main class="pd-page">
+    <div class="container">
+      <div class="pd-breadcrumb">
+        <a href="index.html">Home</a> <i class="fa-solid fa-chevron-right"></i>
+        <a href="shop.html">Shop</a> <i class="fa-solid fa-chevron-right"></i>
+        <span id="pdBreadcrumbCategory">Category</span> <i class="fa-solid fa-chevron-right"></i>
+        <span id="pdBreadcrumbName">Product</span>
+      </div>
+
+      <!-- Product Showcase Grid -->
+      <section class="pd-layout">
+        <!-- Left: Gallery -->
+        <div class="pd-gallery">
+          <div class="pd-main-image-wrap">
+            <span class="product-badge hidden" id="pdDiscountBadge">-0%</span>
+            <img id="pdMainImage" src="" alt="Product image">
+          </div>
+          <div class="pd-thumbs" id="pdThumbnails"></div>
+        </div>
+
+        <!-- Right: Product Info & Actions -->
+        <div class="pd-info">
+          <div class="pd-meta-top">
+            <span class="pd-brand" id="pdBrand">Brand</span>
+            <span class="pd-stock-badge" id="pdStockBadge"><i class="fa-solid fa-circle-check"></i> In Stock</span>
+          </div>
+
+          <h1 class="pd-title" id="pdTitle">Product Name</h1>
+
+          <div class="pd-rating-row">
+            <div class="pd-stars" id="pdStars"></div>
+            <strong id="pdRatingValue">4.8</strong>
+            <span id="pdReviewsCount">(0 reviews)</span>
+          </div>
+
+          <div class="pd-price-box">
+            <span class="pd-price-current" id="pdPriceCurrent">₹0</span>
+            <span class="pd-price-original hidden" id="pdPriceOriginal">₹0</span>
+            <span class="pd-save-tag hidden" id="pdSaveTag">You save ₹0</span>
+          </div>
+          <p class="pd-tax-note">Inclusive of standard packaging. Estimated GST shown at checkout.</p>
+
+          <p class="pd-short-desc" id="pdDescription">Product description loads here.</p>
+
+          <!-- Variants (Color / Size) -->
+          <div class="pd-variants" id="pdVariantsSection">
+            <div class="pd-variant-group" id="pdColorGroup">
+              <label>Color: <strong id="selectedColorLabel">Standard</strong></label>
+              <div class="pd-options" id="pdColorOptions"></div>
+            </div>
+            <div class="pd-variant-group" id="pdSizeGroup">
+              <label>Size / Edition: <strong id="selectedSizeLabel">Standard</strong></label>
+              <div class="pd-options" id="pdSizeOptions"></div>
+            </div>
+          </div>
+
+          <!-- Quantity & Buttons -->
+          <div class="pd-purchase-row">
+            <div class="pd-qty-control">
+              <button type="button" id="pdQtyMinus" aria-label="Decrease quantity"><i class="fa-solid fa-minus"></i></button>
+              <span id="pdQtyValue">1</span>
+              <button type="button" id="pdQtyPlus" aria-label="Increase quantity"><i class="fa-solid fa-plus"></i></button>
+            </div>
+
+            <button type="button" class="btn btn-primary pd-action-btn" id="pdAddToCartBtn">
+              <i class="fa-solid fa-bag-shopping"></i> Add to Cart
+            </button>
+
+            <button type="button" class="btn btn-outline pd-wish-btn" id="pdWishlistBtn" aria-label="Save to wishlist">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+
+          <button type="button" class="btn btn-accent btn-block pd-buy-now-btn" id="pdBuyNowBtn">
+            <i class="fa-solid fa-bolt"></i> Buy Now
+          </button>
+
+          <!-- Delivery / Assurance Highlights -->
+          <div class="pd-assurances">
+            <div class="pd-assurance-item">
+              <i class="fa-solid fa-truck-fast"></i>
+              <span>Free doorstep delivery on orders above ₹999</span>
+            </div>
+            <div class="pd-assurance-item">
+              <i class="fa-solid fa-rotate-left"></i>
+              <span>7-day easy return & replacement policy</span>
+            </div>
+            <div class="pd-assurance-item">
+              <i class="fa-solid fa-shield-halved"></i>
+              <span>Secure Razorpay UPI, Card, Net Banking & COD</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tabs: Description, Specifications & Reviews -->
+      <section class="pd-tabs-section">
+        <div class="pd-tab-headers">
+          <button type="button" class="pd-tab-btn active" data-tab="desc">Description</button>
+          <button type="button" class="pd-tab-btn" data-tab="specs">Specifications</button>
+          <button type="button" class="pd-tab-btn" data-tab="reviews">Customer Reviews</button>
+        </div>
+
+        <div class="pd-tab-panel active" id="tab-desc">
+          <p id="pdFullDescription"></p>
+          <ul class="pd-highlights">
+            <li>Carefully quality-checked before dispatch from our warehouse.</li>
+            <li>Protective tamper-proof packaging for safe transit.</li>
+            <li>Eligible for 7-day easy return if unused and in original condition.</li>
+          </ul>
+        </div>
+
+        <div class="pd-tab-panel" id="tab-specs">
+          <table class="pd-specs-table">
+            <tbody id="pdSpecsBody"></tbody>
+          </table>
+        </div>
+
+        <div class="pd-tab-panel" id="tab-reviews">
+          <div class="pd-reviews-list" id="pdReviewsList"></div>
+          <form id="pdReviewForm" class="pd-review-form">
+            <h3>Write a Review</h3>
+            <div class="form-row">
+              <input type="text" id="revName" required placeholder="Your Name">
+              <select id="revRating" required>
+                <option value="5">5 Stars — Excellent</option>
+                <option value="4">4 Stars — Very Good</option>
+                <option value="3">3 Stars — Good</option>
+                <option value="2">2 Stars — Fair</option>
+                <option value="1">1 Star — Poor</option>
+              </select>
+            </div>
+            <textarea id="revComment" rows="3" required placeholder="Share your experience with this product..."></textarea>
+            <button type="submit" class="btn btn-primary btn-sm">Submit Review</button>
+          </form>
+        </div>
+      </section>
+
+      <!-- Related Products -->
+      <section class="pd-related-section">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title" style="font-size: 1.6rem;">Related Products</h2>
+            <p class="section-subtitle">Customers also explored these similar picks.</p>
+          </div>
+          <a href="shop.html" class="section-link">View All <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div id="pdRelatedGrid" class="product-grid"></div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none;padding-top:0;">
+        <span>© 2026 TRIYATRI-TRADERS. All rights reserved.</span>
+        <a href="shop.html" style="color:#93c5fd;">Back to Shop</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/product-details.js"></script>
+</body>
+</html>
